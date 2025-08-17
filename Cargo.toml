@@ -1,0 +1,11 @@
+[package]
+name = "rustic-sorter"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "rustic_sorter"
+path = "src/lib.rs"
+
+[dependencies]
+

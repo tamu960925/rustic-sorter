@@ -1,0 +1,15 @@
+# Rust build
+target/
+
+# Cargo lockfile for libraries
+Cargo.lock
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+
+# Byproducts
+*.swp
+*.swo
+*.log
